@@ -1,0 +1,48 @@
+{
+  "name": "htl-electronics-web",
+  "version": "0.1.0",
+  "private": true,
+  "browserslist": [
+    "chrome >= 111",
+    "edge >= 111",
+    "firefox >= 111",
+    "safari >= 16.4"
+  ],
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint",
+    "audit:deps": "npm audit --omit=dev",
+    "optimize:hero-video": "powershell -ExecutionPolicy Bypass -File ./scripts/optimize-hero-video.ps1",
+    "export:tme-products": "node --env-file=.env.local scripts/export-tme-products.mjs",
+    "build:tme-excel": "node scripts/build-tme-excel.mjs"
+  },
+  "dependencies": {
+    "@google/generative-ai": "^0.24.1",
+    "@marsidev/react-turnstile": "^1.5.4",
+    "@supabase/ssr": "^0.12.4",
+    "@supabase/supabase-js": "^2.112.0",
+    "@vercel/blob": "^2.4.0",
+    "exceljs": "^3.4.0",
+    "framer-motion": "^12.38.0",
+    "html2canvas": "^1.4.1",
+    "jspdf": "^4.2.1",
+    "lucide-react": "^1.14.0",
+    "next": "^16.4.6",
+    "react": "19.2.4",
+    "react-dom": "19.2.4",
+    "recharts": "^3.9.2"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4",
+    "@types/node": "^20",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "critters": "^0.0.23",
+    "eslint": "^9",
+    "eslint-config-next": "16.2.6",
+    "tailwindcss": "^4",
+    "typescript": "^5"
+  }
+}

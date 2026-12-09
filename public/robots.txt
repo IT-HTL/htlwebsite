@@ -1,0 +1,8 @@
+User-agent: *
+Allow: /
+Disallow: /admin/
+
+# Sitemap
+Sitemap: https://www.htlelectronics.com/sitemap.xml
+Sitemap: https://www.htlelectronics.com/sitemap.txt
+Host: www.htlelectronics.com

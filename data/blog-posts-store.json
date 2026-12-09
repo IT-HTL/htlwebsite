@@ -1,0 +1,106 @@
+[
+  {
+    "id": "local-industria-4-0",
+    "source": "local",
+    "category": "htl-report",
+    "bentoSize": "featured",
+    "title": {
+      "es": "Industria 4.0 y su evolución en los ultimos años",
+      "en": "Industry 4.0 and its evolution in recent years"
+    },
+    "excerpt": {
+      "es": "Conoce más acerca de la industria 4.0, que beneficios trajo y como aplicarla hoy en dia en tu negocio: automatización y eficiencia pura.",
+      "en": "Learn more about Industry 4.0, what benefits it brought and how to apply it today in your business: automation and pure efficiency."
+    },
+    "body": {
+      "es": "¿Qué significa industria 4.0?\n\nLa Industria 4.0, o Cuarta Revolución Industrial, es la digitalización de los procesos de manufactura. Consiste en la integración de tecnologías inteligentes como la Inteligencia Artificial (IA), el Internet de las Cosas (IoT) y el análisis de datos masivos (Big Data) para crear fábricas interconectadas y autónomas.\n\nPilares tecnológicos\n\nLa transformación hacia una \"fábrica inteligente\" se sostiene sobre tecnologías clave:\n\n-Internet de las Cosas (IoT): Permite que las máquinas, sensores y productos se comuniquen entre sí y con los humanos en tiempo real.\n\n-Big Data y Análisis: Recopilación y evaluación de grandes volúmenes de datos para optimizar costos, predecir fallas y tomar decisiones automatizadas.\n\n-Robótica e Inteligencia Artificial: Máquinas con capacidad de aprendizaje y automatización de procesos complejos o peligrosos.\n\n-Ciberseguridad: Protección de las redes industriales y sistemas operativos ante el aumento de la conectividad digital.\n\n-Computación en la Nube y Gemelos Digitales: Creación de réplicas virtuales de los productos o procesos físicos para simular escenarios y mejorar el diseño antes de su fabricación.\n\nBeneficios principales\n\n-Eficiencia: Reduce los tiempos de producción y minimiza los errores humanos al delegar trabajos repetitivos a la automatización.\n\n-Mantenimiento Predictivo: Permite detectar el desgaste de un equipo antes de que se rompa, evitando paradas costosas en las líneas de ensamblaje.\n\n-Sostenibilidad: Optimiza el uso de energía y materias primas, reduciendo el impacto ambiental de la producción.\n\n-Personalización: Facilita la adaptación de los productos a las necesidades específicas del cliente sin alterar la rentabilidad de la producción masiva.",
+      "en": "What does Industry 4.0 mean?\n\nIndustry 4.0, or the Fourth Industrial Revolution, is the digitalization of manufacturing processes. It consists of the integration of intelligent technologies such as Artificial Intelligence (AI), the Internet of Things (IoT) and big data analysis (Big Data) to create interconnected and autonomous factories.\n\nTechnological pillars\n\nThe transformation to a “smart factory” is underpinned by key technologies:\n\n-Internet of Things (IoT): Enables machines, sensors, and products to communicate with each other and with humans in real time.\n\n-Big Data and Analytics: Collection and evaluation of large volumes of data to optimize costs, predict failures and make automated decisions.\n\n-Robotics and Artificial Intelligence: Machines with the ability to learn and automation of complex or dangerous processes.\n\n-Cybersecurity: Protection of industrial networks and operating systems in the face of increased digital connectivity.\n\n-Cloud Computing and Digital Twins: Creation of virtual replicas of physical products or processes to simulate scenarios and improve design before manufacture.\n\nMain benefits\n\n-Efficiency: Reduces production times and minimizes human error by delegating repetitive tasks to automation.\n\n-Predictive Maintenance: Enables the detection of equipment wear before it breaks down, preventing costly downtime on assembly lines.\n\n-Sustainability: Optimizes the use of energy and raw materials, reducing the environmental impact of production.\n\n-Customization: Facilitates adapting products to specific customer needs without affecting the profitability of mass production."
+    },
+    "publishedAt": "2026-06-12",
+    "imageUrl": "/blog/uploads/industry4-0-image-content-1781289050481-kj6ljb.jpg",
+    "imageUrls": [
+      "/blog/uploads/industry4-0-image-content-1781289050481-kj6ljb.jpg"
+    ],
+    "ctaHref": "/contacto",
+    "objectiveKeywords": {
+      "es": [
+        "industria 4.0",
+        "que es la industria 4.0",
+        "que es la automatización",
+        "empresas que aplican la industria 4.0",
+        "evolucion de las industrias en el siglo XXI",
+        "que beneficios trajo  la industria 4.0"
+      ],
+      "en": [
+        "INDUSTRY 4.0.",
+        "which is industry 4.0",
+        "which is automation",
+        "companies applying industry 4.0",
+        "evolution of industries in the 21st century",
+        "what benefits did  industry 4.0 bring"
+      ]
+    },
+    "reportSections": [
+      {
+        "id": "seccion-1",
+        "heading": {
+          "es": "¿Qué significa industria 4.0?",
+          "en": "What does Industry 4.0 mean?"
+        },
+        "content": {
+          "es": "La Industria 4.0, o Cuarta Revolución Industrial, es la digitalización de los procesos de manufactura. Consiste en la integración de tecnologías inteligentes como la Inteligencia Artificial (IA), el Internet de las Cosas (IoT) y el análisis de datos masivos (Big Data) para crear fábricas interconectadas y autónomas.",
+          "en": "Industry 4.0, or the Fourth Industrial Revolution, is the digitalization of manufacturing processes. It consists of the integration of intelligent technologies such as Artificial Intelligence (AI), the Internet of Things (IoT) and big data analysis (Big Data) to create interconnected and autonomous factories."
+        },
+        "imageUrl": "/blog/uploads/industria4-0-1781288390846-7lxuqs.jpg",
+        "mediaCaption": {
+          "es": "Industria 4.0 y como se aplica",
+          "en": "Industry 4.0 and how it applies"
+        }
+      },
+      {
+        "id": "seccion-2",
+        "heading": {
+          "es": "Pilares tecnológicos",
+          "en": "Technological pillars"
+        },
+        "content": {
+          "es": "La transformación hacia una \"fábrica inteligente\" se sostiene sobre tecnologías clave:\n\n-Internet de las Cosas (IoT): Permite que las máquinas, sensores y productos se comuniquen entre sí y con los humanos en tiempo real.\n\n-Big Data y Análisis: Recopilación y evaluación de grandes volúmenes de datos para optimizar costos, predecir fallas y tomar decisiones automatizadas.\n\n-Robótica e Inteligencia Artificial: Máquinas con capacidad de aprendizaje y automatización de procesos complejos o peligrosos.\n\n-Ciberseguridad: Protección de las redes industriales y sistemas operativos ante el aumento de la conectividad digital.\n\n-Computación en la Nube y Gemelos Digitales: Creación de réplicas virtuales de los productos o procesos físicos para simular escenarios y mejorar el diseño antes de su fabricación.",
+          "en": "The transformation to a “smart factory” is underpinned by key technologies:\n\n-Internet of Things (IoT): Allows machines, sensors and products to communicate with each other and with humans in real time.\n\n-Big Data and Analytics: Collection and evaluation of large volumes of data to optimize costs, predict failures and make automated decisions.\n\n-Robotics and Artificial Intelligence: Machines with learning capacity\n\nand automation of complex or hazardous processes.\n\n-Cybersecurity: Protection of industrial networks and operating systems in the face of increased digital connectivity.\n\n-Computing in the Cloud and Digital Twins: Creation of virtual replicas of physical products or processes to simulate scenarios and improve design before manufacture."
+        },
+        "imageUrl": "/blog/uploads/industria4-0-importancia-1781288532474-0ost5l.jpg",
+        "mediaCaption": {
+          "es": "Proceso de automatización de la industria 4.0",
+          "en": "Industry 4.0 Automation Process"
+        }
+      },
+      {
+        "id": "seccion-3",
+        "heading": {
+          "es": "Beneficios principales",
+          "en": "Key benefits"
+        },
+        "content": {
+          "es": "-Eficiencia: Reduce los tiempos de producción y minimiza los errores humanos al delegar trabajos repetitivos a la automatización.\n\n-Mantenimiento Predictivo: Permite detectar el desgaste de un equipo antes de que se rompa, evitando paradas costosas en las líneas de ensamblaje.\n\n-Sostenibilidad: Optimiza el uso de energía y materias primas, reduciendo el impacto ambiental de la producción.\n\n-Personalización: Facilita la adaptación de los productos a las necesidades específicas del cliente sin alterar la rentabilidad de la producción masiva.",
+          "en": "-Efficiency: Reduces production times and minimizes human errors by delegating repetitive work to automation.\n\n-Predictive Maintenance: It allows to detect the wear of an equipment before it breaks, avoiding costly stops on the assembly lines.\n\n-Sustainability: Optimizes the use of energy and raw materials, reducing the environmental impact of production.\n\n-Personalization: Facilitates the adaptation of the\n\nproducts to the specific needs of the customer without altering the profitability of mass production."
+        },
+        "imageUrl": "/blog/uploads/industria4-0-beneficios-1781288985273-cgsujb.jpg",
+        "mediaCaption": {
+          "es": "Beneficios de la industria 4.0 y ramas donde aplican",
+          "en": "Industry 4.0 Benefits and Branches Where They Apply"
+        }
+      }
+    ],
+    "reportRelevance": {
+      "es": "El tema de la industria 4.0 ah favorecido a las empresas con el uso de herramientas tecnológicas avanzadas y de automatización que han devuelto al ser humano el tiempo y la agilidad necesaria para resolver conflictos mayores y ajenos con procesos que incluyen actividad fisica y riesgos potenciales en la salud de los empleados, por lo que la industria 4.0 ha llegado para mejorar y automatizar los procesos de distintos giros empresariales",
+      "en": "The topic of industry 4.0 has favoured companies with the use of advanced technological and automation tools that have returned to the human being the time and agility necessary to resolve major and external conflicts with processes that include physical activity and potential risks to the health of employees, so industry 4.0 has come to improve and automate the processes of different business turns"
+    },
+    "reportTags": [
+      "Automatización",
+      "Industria 4.0",
+      "Evolución empresarial",
+      "Eficiencia",
+      "Ingeniería"
+    ],
+    "archived": false
+  }
+]

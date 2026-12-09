@@ -1,0 +1,855 @@
+MiR Robots Data
+______________________________________________________________
+MiR250 
+
+Información general
+
+Uso designado: Robot móvil autónomo (AMR) para el transporte interno de cargas pequeñas y medianas.
+Color: RAL 7011 / Gris hierro
+
+
+Dimensiones
+
+Longitud: 800 mm | 31,5 pulgadas
+Ancho: 580 mm | 22,8 pulgadas
+Altura: 300 mm | 11,8 pulgadas
+Peso: 94 kg | 207,2 libras
+Distancia al suelo: 25–28 mm | 1,0–1,1 pulgadas
+Superficie de carga: 800 × 580 mm | 31,5 × 22,8 pulgadas
+
+Carga útil
+
+Carga útil maxima: 250 kg | 551 libras
+
+Velocidad y rendimiento
+
+Velocidad maxima: 2,0 m/s (7,2 km/h) | 6,6 pies/s (4,4 mph)
+Tolerancia de brecha transitable: Hasta 20 mm | 0,79 pulgadas
+Tiempo de operación activa con carga útil máxima: Hasta 13 h
+Tiempo de operación activa sin carga útil: Hasta 17 h 30 min
+Tiempo de espera: Hasta 22 h
+Inclinación/Descenso máximo: ± 5% a 0,5 m/s
+
+Fuerza: 
+
+Tipo de batería: Iones de litio
+Relación de carga: Hasta 1:16 (10 minutos de carga proporcionan 2 h 40 min de autonomía con la carga útil máxima)
+Corriente de carga: Hasta 35 A
+Numero de ciclos de carga completos: Mínimo 3000 ciclos
+
+Ambiente
+
+Ambiente: Solo para uso en interiores
+Rango de temperatura ambiente, funcionamiento: 5–40 °C | 41–104 °F (la temperatura ambiente máxima solo se aplica hasta 1 h)
+Humedad: 20–95% sin condensación
+Clasificación IP: IP 21
+Condiciones del suelo: Sin agua, sin aceite, sin suciedad
+
+Cumplimiento
+
+EMC: EN 61000-6-4, EN 61000-6-2, EN 12895
+Diseñado para cumplir con los estándares de seguridad de vehículos industriales: ISO 3691-4 (excepto las cláusulas 4.4, 4.9.4, 5.1, 6 y el Anexo A), ISO 13849-1, ISO 13850, ISO 12100, ITSDF B56-5, RIA R15.08-1
+
+Seguridad: 12 funciones de seguridad según la norma ISO 13849-1. El robot se detiene si se activa alguna función de seguridad.
+
+________________________________________________________________
+MiR Robots Data
+______________________________________________________________
+MiR600 
+
+
+Información general
+
+Uso designado: Robot móvil autónomo (AMR) para el transporte interno de cargas pesadas y palés.
+Color: RAL 7011 / Gris hierro
+
+
+Dimensiones
+
+Longitud: 1 350 mm | 53,1 pulgadas
+Ancho: 910 mm | 35,8 pulgadas
+Altura: 322 mm | 12,7 pulgadas
+Peso: 240 kg | 529,1 libras
+Distancia al suelo: 25–27 mm | 1,0–1,1 pulgadas
+Superficie de carga: 1 304 × 864 mm | 51,3 × 34 pulgadas
+
+Carga útil
+
+Carga útil maxima: 600 kg | 1322,8 libras
+
+Velocidad y rendimiento
+
+Velocidad maxima: 2,0 m/s (7,2 km/h) | 6,6 pies/s (4,4 mph)
+Tolerancia de brecha transitable: Máximo 29 mm | 1,14 pulg a una velocidad máxima de 0,5 m/s | 1,64 ft/s² , desde todos los ángulos
+Tiempo de operación activa con carga útil máxima:  hasta 8 h 30 min
+Tiempo de operación activa sin carga útil: Hasta las 11 h
+Tiempo de espera: Hasta 16 h
+
+
+Fuerza: 
+
+Tipo de batería: Iones de litio
+Relación de carga: Hasta 1:12 ( 30 min de carga = 5 h 45 min de autonomía )
+Corriente de carga: Hasta 35 A
+Numero de ciclos de carga completos: Mínimo 3000 ciclos
+
+Ambiente
+
+Ambiente: Solo para uso en interiores
+Rango de temperatura ambiente, funcionamiento: 5–40 °C | 41–104 °F (la temperatura ambiente máxima solo se aplica hasta 1 h)
+Humedad: 10–95% sin condensación
+Clasificación IP: IP 52
+Condiciones del suelo: Sin agua, sin aceite, sin suciedad
+
+Cumplimiento
+
+EMC: EN61000-6-4
+Diseñado para cumplir con los estándares de seguridad de vehículos industriales: ISO 13849-1—ISO 3691-4 (excepto las cláusulas 4.4, 4.9.4, 5.1, 5.2, 6 y el Anexo A), ISO 12100, ISO 13850, ITSDF B56-5, RIA R15.08-1
+
+Seguridad: 13 funciones de seguridad conforme a la norma ISO 13849-1, certificadas por TüV Rheinland. El robot se detiene si se activa alguna función de seguridad.
+
+Comunicación
+
+Wi-Fi (ordenador robot): Ordenador interno: 2,4 GHz y 5 GHz, 2 antenas externas.
+
+conexiones de E/S: 6 entradas digitales, 6 salidas digitales
+
+Sensores
+
+Escáneres láser de seguridad SICK: 2 unidades, microScan3 (frontal y trasera), proporcionan protección visual de 360° alrededor del robot.
+
+cámaras 3D: Para detección de paletas y obstáculos,
+-2 piezas,
+-Altura del campo de visión: 1800 mm | 70,9 pulg,
+-Distancia del campo de visión delante del robot: 1200 mm | 47,2 pulg,
+-Ángulo horizontal del campo de visión: 114°,
+-Distancia mínima del campo de visión delante del robot para la vista del suelo: 250 mm | 9,8 pulg.
+
+Sensores de proximidad: 8 piezas
+
+Luces y audio
+
+Audio: Vocero
+
+Luces de señalización y estado: Luces indicadoras en los cuatro lados, ocho luces de señalización (dos en cada esquina).
+
+_______________________________________________________________
+
+MiR Robots Data
+______________________________________________________________
+MiR1350
+
+
+Información general
+
+Uso designado: Robot móvil autónomo (AMR) para el transporte interno de cargas pesadas y palés.
+Color: RAL 9005 / Negro azabache
+
+
+Dimensiones
+
+Longitud: 1 350 mm | 53,1 pulgadas
+Ancho: 910 mm | 35,8 pulgadas
+Altura: 322 mm | 12,7 pulgadas
+Peso: 244 kg | 538 libras
+Distancia al suelo: 25–27 mm | 1,0–1,1 pulgadas
+Superficie de carga: 1 304 × 864 mm | 51,3 × 34 pulgadas
+
+Carga útil
+
+Carga útil maxima: 1350 kg | 2976 libras
+
+Velocidad y rendimiento
+
+Velocidad maxima: 1,2 m/s (4,3 km/h) | 3,9 ft/s (2,7 mph)
+Tolerancia de brecha transitable: Separación: máximo 29 mm | 1,14 pulg. a un máximo de 0,5 m/s | 1,64 ft/s² , desde todos los ángulos.
+Tiempo de operación activa con carga útil máxima: 6 h 45 m
+Tiempo de operación activa sin carga útil: 9 h 50 min
+Tiempo de espera: Hasta 12 h 30 min
+
+
+Fuerza: 
+
+Tipo de batería: Iones de litio
+Relación de carga: Hasta 1:12 (10 minutos de carga proporcionan 2 horas de funcionamiento con la carga útil máxima)
+Corriente de carga: Hasta 35 A
+Numero de ciclos de carga completos: Mínimo 3000 ciclos
+
+Ambiente
+
+Ambiente: Solo para uso en interiores
+Rango de temperatura ambiente, funcionamiento: 0–50 °C | 32 °F–122 °F
+Humedad: 20–95% sin condensación
+Clasificación IP: IP 52 
+Condiciones del suelo: Limpio y seco
+
+Cumplimiento
+
+EMC: EN61000-6-4
+Diseñado para cumplir con los estándares de seguridad de vehículos industriales: ISO 13849-1, ISO 3691-4 (excepto las cláusulas 4.4, 4.9.4, 5.1, 5.2, 6 y el Anexo A), ISO 12100, ISO 13850, ITSDF B56-5, RIA R15.08-1 
+
+Seguridad: 13 funciones de seguridad conforme a la norma ISO 13849-1, certificadas por TüV Rheinland. El robot se detiene si se activa alguna función de seguridad.
+
+Comunicación
+
+Wi-Fi (ordenador robot: Ordenador interno: 2,4 GHz y 5 GHz, 2 antenas externas.
+
+Conexiones de E/S de seguridad: 6 entradas digitales, 6 salidas digitales
+
+
+Sensores
+
+Escáneres láser de seguridad SICK: 2 unidades, microScan3 (frontal y trasera), proporcionan protección visual de 360° alrededor del robot.
+
+cámaras 3D: Para detección de paletas y obstáculos,
+-2 piezas,
+-Altura del campo de visión: 1800 mm | 70,9 pulg, 
+-Distancia del campo de visión delante del robot: 1200 mm | 47,2 pulg, 
+-Ángulo horizontal del campo de visión: 114°, 
+-Distancia mínima del campo de visión delante del robot para la vista del suelo: 250 mm | 9,8 pulg. 
+
+Sensores de proximidad: 8 piezas
+
+Luces y Audio
+
+Audio: Vocero
+
+Luces de señalización y estado: Luces indicadoras en los cuatro lados, ocho luces de señalización (dos en cada esquina).
+
+_____________________________________________________________________________
+
+MiR Robots Data
+_____________________________________________________________________________
+MiR1200 PalletJack
+
+
+Información general
+
+Uso designado: Robot móvil autónomo (AMR) para el transporte automatizado y sin conductor de cargas pesadas.
+Color: RAL 7011 / Gris Hierro
+
+
+Dimensiones
+
+Longitud: 1934 mm | 76,14 pulgadas
+Ancho: 820 mm | 31,5 pulgadas
+Altura: 2 120 mm | 83,86 pulgadas
+Peso: 750 kg | 1786 libras
+Altura máxima de elevación de la carretilla elevadora: 1140 mm | 44,9 pulgadas
+
+Carga útil
+
+Carga útil maxima: 1200 kg | 2646 libras
+
+Actuación
+
+Velocidad máxima: 1,5 m/s (5,4 km/h) | 4,9 pies/s (3,6 mph)
+
+Fuerza: 
+
+Tipo de batería: Iones de litio, tres piezas
+Tiempo de operación activa con carga útil máxima: Hasta 10 h
+
+
+Ambiente
+
+Ambiente: Solo para uso en interiores
+Rango de temperatura ambiente, funcionamiento: Solo para uso en interiores
+Humedad: 20–95% sin condensación
+Clasificación IP: IP 52
+Condiciones del suelo: Limpio y seco
+
+Cumplimiento
+
+Diseñado para cumplir con los estándares de seguridad de vehículos industriales: EN ISO 12100:2010, ISO 13849-1:2023, EN ISO 13850:2015, EN ISO 3691-4:2023, EN IEC 61000-6-4:2007/A1:2011, EN IEC 61000-6-2:2005/AC:2005, EN 12895:2015+A1:2019
+
+
+Sensores
+
+Escáneres láser de seguridad SICK: 3 piezas (delantera y trasera), que proporcionan protección visual de 360° alrededor del robot.
+
+cámaras 3D: 5 piezas,
+-Para la detección de palés y obstáculos.
+Lidar 3D: 1 pieza, encima del robot
+
+Sensor ultrasónico: 1 unidad Para detectar que los palets se colocan de forma segura en las horquillas
+
+
+_____________________________________________________________________________
+
+MC250
+
+(Software inteligente, tareas ilimitadas: MC250 automatiza todo, desde el mantenimiento de máquinas hasta la manipulación de materiales.)
+
+Información Téncica
+
+-Compatible con: MiR250
+-SOFTWARE DE HABILIDADES ER
+-Interfaz de usuario para la programación
+-Interfaz de superusuario para programación
+-Programación basada en bloques mediante arrastrar y soltar
+-Bloques preprogramados para facilitar su uso.
+-Bloques personalizables fáciles de usar
+-Interfaz web que se puede manejar desde su teléfono inteligente, tableta o computadora.
+
+ER-VISIÓN
+
+-Calibración con marcadores (estándar): calibración rápida, fiable y precisa de 1 mm mediante marcadores que se colocan en posiciones fijas, por ejemplo, en estantes.
+-Detección de objetos 2D y coincidencia de plantillas (estándar): elimina la necesidad de marcadores, se utiliza para objetos colocados en superficies planas, por ejemplo, mesas.
+-Detección de objetos 3D y estimación de pose (opcional): algoritmos de IA utilizados para definir la posición de los objetos y cómo agarrarlos sin necesidad de marcadores.
+
+Características:
+
+-Sistema de visión integrado
+-Sistema de indicación de estado mediante luz para robot completo
+-Sistema de seguridad/parada de emergencia integrado para todo el robot.
+-Placa de fijación con rosca M6 para la sujeción de accesorios.
+-Modular y flexible: fácil de adaptar a su aplicación.
+
+_____________________________________________________________________________
+
+MC600
+
+(Maximiza la productividad con la versátil MC600.)
+
+Información Técnica
+
+-Compatible con: MiR600
+-SOFTWARE DE HABILIDADES ER
+-Interfaz de usuario para la programación
+-Interfaz de super usuario para programación
+-Programación basada en bloques mediante arrastrar y soltar
+-Bloques preprogramados para facilitar su uso.
+-Los "bloques" personalizables son fáciles de crear.
+-Interfaz web que se puede manejar desde su teléfono inteligente, tableta o computadora.
+
+ER-VISIÓN
+
+-Calibración con marcadores (estándar): calibración rápida, fiable y precisa de 1 mm mediante marcadores que se utilizan en posiciones fijas, por ejemplo, estantes, máquinas, etc.
+-Detección de objetos 2D y coincidencia de plantillas (estándar): elimina la necesidad de marcadores y se utiliza para objetos colocados sobre superficies planas, por ejemplo, mesas.
+-Detección de objetos 3D y estimación de pose (opcional): algoritmos de IA utilizados para definir la posición de los objetos y cómo agarrarlos sin necesidad de marcadores.
+
+Características
+
+
+-Compatible with: MiR600
+-3D object detection and pose estimation
+
+
+_______________________________________________________________________________________
+_______________________________________________________________________________________
+_______________________________________________________________________________________
+Añadiremos nuevos productos al catalogo de la tienda con las siguientes especificaciones
+
+los siguientes 6 modelos 3 variantes del mir600 y 3 mas de mir1350, son soluciones que se le ofrecen a cada mir, considerados como, se muestran a continuación:
+
+
+
+MIR 600 PALLET LIFT (La imagen de este producto se llama 'mir600 pallet lift.svg')
+
+Información Técnica:
+
+-Velocidad máxima: 2.0 m/s
+-Tiempo de funcionamiento: 10,5 hrs
+-Carga útil: 600 kg
+
+Características:
+-Sistema que capacita al MiR600 para elevar y transportar de forma autónoma palés EU.
+-Ofrece manipulación estable con cargas útiles de hasta 500 kg.
+-Optimización de transporte de palés sin esfuerzo.
+
+_______________________________________________________________________________________
+
+MIR 600 EU PALLET LIFT (La imagen de este producto se llama 'mir600 eu pallet lift.svg')
+
+Información Técnica:
+
+-Velocidad máxima: 2.0 m/s
+-Tiempo de funcionamiento: 10,5 hrs
+-Carga útil: 600 kg
+
+Características:
+-La solución EU Pallet Lift para MiR600 AMR
+-Sistema que capacita al MiR600 para elevar y transportar de forma autónoma palés EU
+-Permite la transportación de palés sin esfuerzo y sin necesidad de modificar la disposición de sus instalaciones
+
+_______________________________________________________________________________________
+
+MIR600 SHELFT LIFT (La imagen de este producto se llama 'mir600 shelf lift.svg')
+
+¿Buscas optimizar el transporte de cargas pesadas?
+
+Información técnica
+-Solicitud: Utilice el elevador de estantes MiR para MiR600 y MiR1350.
+-Carga útil: Mueva carros de hasta 500 kg con MiR600 y de hasta 1250 kg con MiR1350.
+-Carritos: Un robot puede manejar varios carros con el elevador de estantes MiR.
+-Navegación: No es necesario modificar la distribución de sus instalaciones gracias a la navegación autónoma.
+-Seguridad: Trabaja de forma segura en entornos dinámicos.
+
+Características:
+-Transporte de cargas pesadas optimizado con el módulo superior de MiR Shelf Lift para robots MiR600 y MiR1350.
+-Permite recoger y entregar tanto carros como estanterías de forma autónoma.
+-Garantiza flexibilidad en el transporte de cargas de diversos tamaños.
+
+_______________________________________________________________________________________
+
+MIR1350 PALLET LIFT (La imagen de este producto se llama 'mir1350 pallet lift.svg')
+
+información Técnica:
+-Velocidad máxima: 1,2 m/s.
+-Tiempo de funcionamiento: 10,5 Hrs.
+-Carga útil: 1250 kg.
+
+Características:
+-Facilita el transporte de palés de distintos tamaños, incluyendo los de 40" * 48".
+-Eleva y baja eficazmente los palés de la estantería MiR Pallet Rack.
+-Garantiza la estabilidad durante el transporte de cargas útiles de hasta 1250 kg.
+
+Ventajas:
+-Más que un accesorio, es una mejora estratégica para cualquier operación de logística.
+-Elimina el trabajo repetitivo permitiendo a los empleados centrarse en responsabilidades más valiosas.
+-Prevención de lesiones por esfuerzo e incidentes de seguridad.
+Agiliza los flujos internos y permite un funcionamiento continuo y autónomo.
+-Integración a la perfección con MiR1350 y MiR Fleet.
+
+_______________________________________________________________________________________
+
+MIR1350 EU PALLET LIFT (La imagen de este producto se llama 'mir1350 eu pallet lift.svg')
+
+Información técnica:
+
+-Velocidad máxima: 1.2 m/s.
+-Autonomía: 10.5 Horas
+-Carga útil: 1250 kg
+
+Características:
+-Garantiza manipulación y el transporte estable de sus palés 
+-Permite elevar palés de manera autónoma desde la estantería MiR EU Pallet Rack.
+-Con este accesorio, el MiR1350 recoge, transporta y descarga palés de forma autónoma, liberando a los empleados para tareas más valiosas.
+
+_______________________________________________________________________________________
+
+MiR1350 SHELF LIFT (La imagen de este producto se llama 'mir1350 shelf lift.svg')
+
+¿Buscas optimizar el transporte de cargas pesadas?
+
+Información técnica:
+
+-Aplicación: Utilice MiR Shelf Lift para MiR600 y MiR1350.
+-Carga útil: Mueva carros de hasta 500 kg con MiR600 y de hasta 1250 kg con MiR1350.
+-Carros: Un robot puede manipular varios carros con MiR Shelf lift.
+-Navegación: No es necesario modificar la disposición de sus instalaciones gracias a la navegación autónoma.
+-Seguridad: Trabaja con seguridad en entornos dinámicos.
+
+_______________________________________________________________________________________
+
+Mobile Cobots (MC) ER-FLEX MODELS (Al activar el filtro de 'MC' que es para mobile cobots y seleccionar en categoría 'ER-FLEX' mostrar el siguiente mensaje informativo acerca de los ER-FLEX:
+​​
+
+Benefíciese de la movilidad de la delgada base MiR250 y de la versátil flexibilidad del brazo de Universal Robots, disponible en los modelos UR7e , UR12e , UR16e ,  UR15 y UR8 Long  para adaptarse a sus necesidades específicas.
+
+ER-FLEX está disponible con recubrimiento ESD .
+
+_______________________________________________________________________________________
+
+MC250-7e (ER-FLEX Model) (La imagen de este producto se llama 'mc250 7e.svg')
+
+Información de brazo:
+
+-Carga útil: 7,5 kg.
+-Alcance máximo: 850 mm.
+-No. de producto: 102250
+
+Características Físicas:
+
+-Huella del pie: 80 * 58 cm
+-Espacio de carga: 51,6 * 56 cm
+-Peso: 209 - 229 kg
+- Carga útil de transporte: Hasta 165 kg
+-Velocidad máxima de conducción: 2 m/s
+
+Energía: (Minizable/Maximizable)
+
+-Batería: 34.2 Ah / 1.63 kWh.
+-Autonomía: 8 hrs (100% - 10%).
+-Utilización: 20 Hrs por dia.
+(La operación y utilización son un estimado solamente)
+
+Entorno: (Minizable/Maximizable)
+
+-Humedad: 10-95 % (No condensante)
+-Temperatura de ambiente: 5-40°C (Temperatura de ambiente máximo por 1 hr)
+-Clasificación IP: IP21 (Brazo y torre -IP54)
+
+Otros: (Minizable/Maximizable)
+-WiFi: Dual-Band Wireless (Estándares b/a/g/n/ac)
+Precisión de visión: 1mm
+
+Seguridad: (Minizable/Maximizable)
+
+-Scanners laser: Detecta objetos desde lejos, 360°
+-Camaras 3D: detecta objetos dentro de un campo de visión de hasta 1,8 m de altura y 1,2 m de distancia.
+-Sensores de proximidad: Escanea el suelo que rodea al robot.
+-Parada de protección: Los brazos entran en modo de parada de protección en caso de fuerzas inesperadas.
+
+____________________________________________________________________________________
+
+MC250-12e (ER-FLEX Model) (La imagen de este producto se llama 'mc250 12e.svg')
+
+Información de brazo:
+
+-Carga útil: 12,5 kg.
+-Alcance máximo: 1300 mm.
+-No. de producto: 102450
+
+Características Físicas:
+
+-Huella del pie: 80 * 58 cm
+-Espacio de carga: 51,6 * 56 cm
+-Peso: 209 - 229 kg
+- Carga útil de transporte: Hasta 165 kg
+-Velocidad máxima de conducción: 2 m/s
+
+Energía: (Minizable/Maximizable)
+
+-Batería: 34.2 Ah / 1.63 kWh.
+-Autonomía: 8 hrs (100% - 10%).
+-Utilización: 20 Hrs por dia.
+(La operación y utilización son un estimado solamente)
+
+Entorno: (Minizable/Maximizable)
+
+-Humedad: 10-95 % (No condensante)
+-Temperatura de ambiente: 5-40°C (Temperatura de ambiente máximo por 1 hr)
+-Clasificación IP: IP21 (Brazo y torre -IP54)
+
+Otros: (Minizable/Maximizable)
+-WiFi: Dual-Band Wireless (Estándares b/a/g/n/ac)
+Precisión de visión: 1mm
+
+Seguridad: (Minizable/Maximizable)
+
+-Scanners laser: Detecta objetos desde lejos, 360°
+-Camaras 3D: detecta objetos dentro de un campo de visión de hasta 1,8 m de altura y 1,2 m de distancia.
+-Sensores de proximidad: Escanea el suelo que rodea al robot.
+-Parada de protección: Los brazos entran en modo de parada de protección en caso de fuerzas inesperadas.
+
+____________________________________________________________________________________
+
+MC250-16e (ER-FLEX Model) (La imagen de este producto se llama 'mc250 16e.svg')
+
+Información de brazo:
+
+-Carga útil: 16 kg.
+-Alcance máximo: 900 mm.
+-No. de producto: 102650
+
+Características Físicas:
+
+-Huella del pie: 80 * 58 cm
+-Espacio de carga: 51,6 * 56 cm
+-Peso: 209 - 229 kg
+- Carga útil de transporte: Hasta 165 kg
+-Velocidad máxima de conducción: 2 m/s
+
+Energía: (Minizable/Maximizable)
+
+-Batería: 34.2 Ah / 1.63 kWh.
+-Autonomía: 8 hrs (100% - 10%).
+-Utilización: 20 Hrs por dia.
+(La operación y utilización son un estimado solamente)
+
+Entorno: (Minizable/Maximizable)
+
+-Humedad: 10-95 % (No condensante)
+-Temperatura de ambiente: 5-40°C (Temperatura de ambiente máximo por 1 hr)
+-Clasificación IP: IP21 (Brazo y torre -IP54)
+
+Otros: (Minizable/Maximizable)
+-WiFi: Dual-Band Wireless (Estándares b/a/g/n/ac)
+Precisión de visión: 1mm
+
+Seguridad: (Minizable/Maximizable)
+
+-Scanners laser: Detecta objetos desde lejos, 360°
+-Camaras 3D: detecta objetos dentro de un campo de visión de hasta 1,8 m de altura y 1,2 m de distancia.
+-Sensores de proximidad: Escanea el suelo que rodea al robot.
+-Parada de protección: Los brazos entran en modo de parada de protección en caso de fuerzas inesperadas.
+
+____________________________________________________________________________________
+
+MC250-15 (ER-FLEX Model) (La imagen de este producto se llama 'mc250 15.svg')
+
+Información de brazo:
+
+-Carga útil: 17,5 kg.
+-Alcance máximo: 1300 mm.
+-No. de producto: 102850
+
+Características Físicas:
+
+-Huella del pie: 80 * 58 cm
+-Espacio de carga: 51,6 * 56 cm
+-Peso: 209 - 229 kg
+- Carga útil de transporte: Hasta 165 kg
+-Velocidad máxima de conducción: 2 m/s
+
+Energía: (Minizable/Maximizable)
+
+-Batería: 34.2 Ah / 1.63 kWh.
+-Autonomía: 8 hrs (100% - 10%).
+-Utilización: 20 Hrs por dia.
+(La operación y utilización son un estimado solamente)
+
+Entorno: (Minizable/Maximizable)
+
+-Humedad: 10-95 % (No condensante)
+-Temperatura de ambiente: 5-40°C (Temperatura de ambiente máximo por 1 hr)
+-Clasificación IP: IP21 (Brazo y torre -IP54)
+
+Otros: (Minizable/Maximizable)
+-WiFi: Dual-Band Wireless (Estándares b/a/g/n/ac)
+Precisión de visión: 1mm
+
+Seguridad: (Minizable/Maximizable)
+
+-Scanners laser: Detecta objetos desde lejos, 360°
+-Camaras 3D: detecta objetos dentro de un campo de visión de hasta 1,8 m de altura y 1,2 m de distancia.
+-Sensores de proximidad: Escanea el suelo que rodea al robot.
+-Parada de protección: Los brazos entran en modo de parada de protección en caso de fuerzas inesperadas.
+
+______________________________________________________________________________________
+
+MC250-8 Long (ER-FLEX Model) (La imagen de este producto se llama 'mc250-8 long.svg')
+
+Información de brazo:
+
+-Carga útil: 10 kg.
+-Alcance máximo: 1750 mm.
+-No. de producto: 103050
+
+Características Físicas:
+
+-Huella del pie: 80 * 58 cm
+-Espacio de carga: 51,6 * 56 cm
+-Peso: 209 - 229 kg
+- Carga útil de transporte: Hasta 165 kg
+-Velocidad máxima de conducción: 2 m/s
+
+Energía: (Minizable/Maximizable)
+
+-Batería: 34.2 Ah / 1.63 kWh.
+-Autonomía: 8 hrs (100% - 10%).
+-Utilización: 20 Hrs por dia.
+(La operación y utilización son un estimado solamente)
+
+Entorno: (Minizable/Maximizable)
+
+-Humedad: 10-95 % (No condensante)
+-Temperatura de ambiente: 5-40°C (Temperatura de ambiente máximo por 1 hr)
+-Clasificación IP: IP21 (Brazo y torre -IP54)
+
+Otros: (Minizable/Maximizable)
+-WiFi: Dual-Band Wireless (Estándares b/a/g/n/ac)
+Precisión de visión: 1mm
+
+Seguridad: (Minizable/Maximizable)
+
+-Scanners laser: Detecta objetos desde lejos, 360°
+-Camaras 3D: detecta objetos dentro de un campo de visión de hasta 1,8 m de altura y 1,2 m de distancia.
+-Sensores de proximidad: Escanea el suelo que rodea al robot.
+-Parada de protección: Los brazos entran en modo de parada de protección en caso de fuerzas inesperadas.
+_____________________________________________________________________________________
+
+NOTA: Todos estos modelos ER-FLEX cuentan con un modelo ESD (Electrostatic discharge) el cual la imagen cambia pero las especificaciones son las mismas, añadir un filtro en cada mc dentro de su ficha para poder cambiar entre el normal y el ESD, los nombres de los archivos de los mc con categoría ESD solo se le agrega un 'esd' al nombre antes de su extension, por ejemplo 'mc250 7e esd.svg'
+______________________________________________________________________________________
+
+ER-MAX MODEL (Al activar el filtro de 'MC' que es para mobile cobots y seleccionar en categoría 'ER-MAX' mostrar el siguiente mensaje informativo acerca de los ER-MAX:
+
+
+cobot móvil más potente hasta la fecha. Basado en la plataforma MiR600 (de Mobile Industrial Robots), ER-MAX está disponible con los manipuladores UR20 y UR30 (de Universal Robots). Con un gran alcance, alta capacidad de carga y programación sencilla, ER-MAX está diseñado para una rápida implementación y una integración perfecta en su flujo de trabajo, aumentando la productividad y la flexibilidad en la fabricación y la logística.
+
+______________________________________________________________________________________
+
+MC600-20 (ER-MAX Model) (La imagen de este producto se llama 'mc600 20.svg')
+
+Información de brazo:
+
+-Carga útil: 25 kg.
+-Alcance máximo: 1750 mm.
+
+Características Físicas:
+
+-Huella del pie: 135 * 91 cm
+-Espacio de carga: 103 * 86 cm
+-Peso: 460 kg
+- Carga útil de transporte: 380 kg
+-Velocidad máxima de conducción: 2 m/s
+
+Energía: (Minizable/Maximizable)
+
+-Batería: 34.2 Ah / 1.63 kWh.
+-Autonomía: 4 hrs (100% - 10%).
+-Utilización: 20½ Hrs por dia.
+(La operación y utilización son un estimado solamente)
+
+Entorno: (Minizable/Maximizable)
+
+-Humedad: 10-95 % (No condensante)
+-Temperatura de ambiente: 5-40°C (Temperatura de ambiente máximo por 1 hr)
+-Clasificación IP: IP52 (Brazo y torre -IP54)
+
+Otros: (Minizable/Maximizable)
+-WiFi: Dual-Band Wireless (Estándares b/a/g/n/ac)
+Precisión de visión: 1mm
+
+Seguridad: (Minizable/Maximizable)
+
+-Scanners laser: Detecta objetos desde lejos, 360°
+-Camaras 3D: detecta objetos dentro de un campo de visión de hasta 1,8 m de altura y 1,2 m de distancia.
+-Sensores de proximidad: Escanea el suelo que rodea al robot.
+-Parada de protección: Los brazos entran en modo de parada de protección en caso de fuerzas inesperadas.
+
+_____________________________________________________________________________________
+
+MC600 30 (ER-MAX Model) (La imagen de este producto se llama 'mc600 30.svg')
+
+Información de brazo:
+
+-Carga útil: 35 kg.
+-Alcance máximo: 1300 mm.
+
+Características Físicas:
+
+-Huella del pie: 135 * 91 cm
+-Espacio de carga: 103 * 86 cm
+-Peso: 460 kg
+- Carga útil de transporte: 380 kg
+-Velocidad máxima de conducción: 2 m/s
+
+Energía: (Minizable/Maximizable)
+
+-Batería: 34.2 Ah / 1.63 kWh.
+-Autonomía: 4 hrs (100% - 10%).
+-Utilización: 20½ Hrs por dia.
+(La operación y utilización son un estimado solamente)
+
+Entorno: (Minizable/Maximizable)
+
+-Humedad: 10-95 % (No condensante)
+-Temperatura de ambiente: 5-40°C (Temperatura de ambiente máximo por 1 hr)
+-Clasificación IP: IP52 (Brazo y torre -IP54)
+
+Otros: (Minizable/Maximizable)
+-WiFi: Dual-Band Wireless (Estándares b/a/g/n/ac)
+Precisión de visión: 1mm
+
+Seguridad: (Minizable/Maximizable)
+
+-Scanners laser: Detecta objetos desde lejos, 360°
+-Camaras 3D: detecta objetos dentro de un campo de visión de hasta 1,8 m de altura y 1,2 m de distancia.
+-Sensores de proximidad: Escanea el suelo que rodea al robot.
+-Parada de protección: Los brazos entran en modo de parada de protección en caso de fuerzas inesperadas.
+
+_____________________________________________________________________________________
+NOTA: Los modelos de ER-MAX no tienen modelo ESD a diferencia de los ER-FLEX
+_____________________________________________________________________________________
+
+MIR250 SHELF CARRIER (La imagen de este producto se llama 'mir250 shelf carrier.svg')
+
+Información técnica
+
+-Velocidad máxima: 1,2 m/s 
+-Tiempo de ejecución: 10 Horas
+-Carga útil: 300 kg
+
+Ventajas: 
+
+-Versatilidad: Puede utilizarse para transportar estanterías, cajas, anaqueles o carros.
+-Cargas útiles elevadas: Recoge y transporta cargas de hasta 300 kg (661 lbs).
+-Eficiencia: Reasignar a los empleados a actividades de mayor valor.
+-Seguridad: Desplácese con seguridad alrededor de personas y obstáculos.
+-Productividad: No hay limitaciones en cuanto al número de carros que el robot puede transportar.
+
+Características: (Minimizable/maximizable)
+
+-Es un módulo estándar que se adapta al MiR250.
+-Permite al robot recoger y entregar estantes, carros y otros objetos.
+-Transportar y distribuir de forma eficiente varios carros y estantes en sus instalaciones.
+-Optimizar el uso de los robots MiR250.
+-Superar limitaciones de estantes fijos montados directamente en el robot.
+
+_____________________________________________________________________________________
+
+MIR250 HOOK (La imagen de este producto se llama 'mir250 hook.svg')
+
+Información técnica:
+
+-Velocidad máxima: 2,0 m/s
+-Tiempo de ejecución: 10 Horas
+Carga útil: 500 kg
+
+Ventajas:
+
+-Eficiencia: Optimice las tareas de remolque de diversas cargas útiles y carros con facilidad.
+-Seguridad: Muévase con seguridad sorteando personas y obstáculos.
+-Altas capacidades de carga útil: Soporta cargas de hasta 500 kg (1100 libras).
+-Software de vanguardia: Solución AMR de alto rendimiento, gracias a su software de vanguardia.
+Autonomía: Utiliza la tecnología de reconocimiento de etiquetas April para una recogida eficiente de los carritos.
+
+Características: (Minimizable/maximizable)
+
+-Ayuda a alcanzar la maxima eficiencia.
+-Diseño patentado de carga útil extendida
+-Fácil de usar y alta eficiencia.
+-Recoge y remolca carros con facilidad en entornos de producción, logística y atención médica.
+-Identifica los carros mediante etiquetas AprilTags.
+-Puede recoger carros de diferentes alturas, transportándolos de forma autónoma según sus especificaciones.
+
+_____________________________________________________________________________________
+
+MIR CHARGE 48V (La imagen de este producto se llama 'mir charger 48v.svg')
+
+Una estación de carga totalmente automática
+
+Especificaciones técnicas: 
+
+-Fácil d einstalar: Fácil de instalar en sus instalaciones y ocupa poco espacio.
+-Colabora con MiR Fleet: Evalúa los niveles de batería de su flota para optimizar los tiempos de carga.
+-Robots funcionando las 24 horas: Mantiene tus robots cargados y funcionando las 24 horas.
+
+Caractertisticas: (Minimizable/maximizable)
+
+-permite que los robots MiR250, MiR600 y MiR1350 se recarguen automáticamente según sea necesario.
+-Utiliza alimentación estándar.
+-garantiza la disponibilidad del robot las 24 horas del día, los 7 días de la semana..
+-Integración perfecta con MiR Fleet.
+-Construidos para entornos difíciles.
+-Compacto y fácil de instalar
+
+_____________________________________________________________________________________
+
+MiR Fleet Enterprise (La imagen de este producto se llama 'mir fleet software.svg')
+
+Software de gestión escalable y segura para flotas de robots móviles autónomos (AMR).
+
+ Especificaciones Técnicas:
+
+-Entorno compatible: Servidores Windows, entornos en la nube (Cloud) y sistemas virtualizados.
+-Arquitectura de red: Modelo de Publicación-Suscripción (Pub-Sub) para un intercambio de datos más ágil.
+-Estándar de seguridad: Cumple con la normativa internacional IEC 62443 Parte 4-2 (SL-C 3).
+-Capacidad de flota: Optimizado para gestionar de forma fluida más de 100 unidades AMR.
+
+Características Principales:
+
+-Seguridad de Nivel Empresarial: Incorpora inicio de sesión único (SSO), registros de auditoría detallados y control de permisos de usuario.
+-Plataforma Modular: Diseñada para integrar fácilmente nuevas funciones y actualizaciones tecnológicas a futuro.
+-Control de Tráfico Avanzado: Coordinación inteligente de rutas y procesos para hardware AMR.
+-Configuración Personalizable: Control total para los equipos de TI, alineándose con las políticas de cada empresa.
+
+ Ventajas Clave:
+
+-Escalabilidad sin saturación: Permite aumentar el tamaño de la flota sin sobrecargar la red de su empresa.
+-Operaciones blindadas: Protege su logística interna contra ciberamenazas gracias a su enfoque de seguridad proactivo.
+-Fácil integración: Se acopla sin problemas a las infraestructuras de TI modernas ya existentes, acelerando su implementación.
+-Máxima productividad: Optimiza los flujos de manipulación de materiales, reduciendo cuellos de botella e impulsando la eficiencia logística.

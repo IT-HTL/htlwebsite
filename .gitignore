@@ -1,0 +1,69 @@
+# See https://help.github.com/articles/ignoring-files/ for more about ignoring files.
+
+# dependencies
+/node_modules
+/.pnp
+.pnp.*
+.yarn/*
+!.yarn/patches
+!.yarn/plugins
+!.yarn/releases
+!.yarn/versions
+
+# testing
+/coverage
+
+# next.js
+/.next/
+/out/
+
+# production
+/build
+
+# misc
+.DS_Store
+*.pem
+.tmp-*.html
+
+# debug
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+
+# env files — keep a template for onboarding; never commit real secrets
+.env*
+!.env.example
+
+# vercel
+.vercel
+
+# TME catalog export — local scripts & generated data (never commit)
+/exports/
+/scripts/export-tme-products.mjs
+/scripts/build-tme-excel.mjs
+TME_API_documentation.txt
+
+# typescript
+*.tsbuildinfo
+next-env.d.ts
+
+# Documentación interna / operativa (no forma parte del runtime)
+docs/
+
+# Scratch / dumps locales (no necesarios para build ni deploy)
+/tmp/
+
+# Supabase CLI local state (IDs de proyecto / temp)
+/supabase/.temp/
+
+# Herramientas de editor / agentes (no runtime)
+AGENTS.md
+.cursor/
+.cursorrules
+.cursorignore
+.claude/
+CLAUDE.md
+.idea/
+.vscode/
+*.code-workspace
