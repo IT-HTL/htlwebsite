@@ -21,6 +21,10 @@ import {
 } from "@/components/account/account-styles";
 import { useAuth } from "@/contexts/auth-context";
 import { useLanguage } from "@/contexts/language-context";
+import {
+  authUserMissingMessage,
+  isAuthUserMissingError,
+} from "@/lib/auth-session-errors";
 import { reportSecurityAudit } from "@/lib/security-audit";
 import {
   clearConsoleUnlock,
@@ -42,7 +46,7 @@ export function StaffConsoleGate({ children }: { children: ReactNode }) {
   const { locale } = useLanguage();
   const L = locale === "es" ? "es" : "en";
   const router = useRouter();
-  const { configured, loading, user, isStaff, verifyMfa } = useAuth();
+  const { configured, loading, user, isStaff, verifyMfa, signOut } = useAuth();
   const [phase, setPhase] = useState<GatePhase>("loading");
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState<string | null>(null);
@@ -51,6 +55,17 @@ export function StaffConsoleGate({ children }: { children: ReactNode }) {
   const [secret, setSecret] = useState<string | null>(null);
   const [code, setCode] = useState("");
   const [unlockedOnce, setUnlockedOnce] = useState(false);
+
+  const recoverInvalidSession = useCallback(async () => {
+    clearConsoleUnlock();
+    setError(authUserMissingMessage(L));
+    try {
+      await signOut("local");
+    } catch {
+      // signOut remoto puede fallar si el usuario ya no existe; local limpia cookies.
+    }
+    router.replace("/cuenta/login?next=/admin/htl&reason=session_invalid");
+  }, [L, router, signOut]);
 
   const evaluate = useCallback(async () => {
     if (!configured) {
@@ -112,10 +127,14 @@ export function StaffConsoleGate({ children }: { children: ReactNode }) {
 
       setPhase("verify");
     } catch (e) {
+      if (isAuthUserMissingError(e)) {
+        await recoverInvalidSession();
+        return;
+      }
       setError(e instanceof Error ? e.message : "Error");
       setPhase("verify");
     }
-  }, [configured, loading, user, isStaff, router]);
+  }, [configured, loading, user, isStaff, router, recoverInvalidSession]);
 
   useEffect(() => {
     const timer = window.setTimeout(() => {
@@ -156,6 +175,10 @@ export function StaffConsoleGate({ children }: { children: ReactNode }) {
       setSecret(data.totp.secret);
       setCode("");
     } catch (e) {
+      if (isAuthUserMissingError(e)) {
+        await recoverInvalidSession();
+        return;
+      }
       setError(e instanceof Error ? e.message : "Error");
     } finally {
       setBusy(false);
@@ -189,6 +212,10 @@ export function StaffConsoleGate({ children }: { children: ReactNode }) {
       setUnlockedOnce(true);
       setPhase("ready");
     } catch (err) {
+      if (isAuthUserMissingError(err)) {
+        await recoverInvalidSession();
+        return;
+      }
       setError(err instanceof Error ? err.message : "Error");
     } finally {
       setBusy(false);
@@ -206,6 +233,10 @@ export function StaffConsoleGate({ children }: { children: ReactNode }) {
       setUnlockedOnce(true);
       setPhase("ready");
     } catch (err) {
+      if (isAuthUserMissingError(err)) {
+        await recoverInvalidSession();
+        return;
+      }
       setError(
         err instanceof Error
           ? err.message
