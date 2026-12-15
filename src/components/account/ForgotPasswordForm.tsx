@@ -21,9 +21,8 @@ import {
   TurnstileField,
 } from "@/components/account/TurnstileField";
 import { useLanguage } from "@/contexts/language-context";
-import { getPasswordRecoveryRedirectUrl } from "@/lib/auth-urls";
 import { reportSecurityAudit } from "@/lib/security-audit";
-import { createClient, isSupabaseBrowserReady } from "@/lib/supabase/client";
+import { isSupabaseBrowserReady } from "@/lib/supabase/client";
 
 export function ForgotPasswordForm() {
   const { locale } = useLanguage();
@@ -66,21 +65,18 @@ export function ForgotPasswordForm() {
       setError(t.captcha[L]);
       return;
     }
-    const supabase = createClient();
-    if (!supabase) {
-      setError(t.notConfigured[L]);
-      return;
-    }
     setBusy(true);
     try {
-      const { error: resetError } = await supabase.auth.resetPasswordForEmail(
-        email.trim(),
-        {
-          redirectTo: getPasswordRecoveryRedirectUrl(),
+      // Envío branded vía Resend (API propia). No usa el mailer default de Supabase.
+      const res = await fetch("/api/account/password-recovery", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({
+          email: email.trim(),
           ...(captchaToken ? { captchaToken } : {}),
-        },
-      );
-      if (resetError) throw resetError;
+        }),
+      });
+      if (!res.ok) throw new Error("recovery_failed");
       reportSecurityAudit("password_recovery_requested", {
         email: email.trim(),
       });
