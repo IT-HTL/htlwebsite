@@ -265,8 +265,11 @@ export function CompleteProfileForm() {
             personal.taxRegimeOther,
           ),
           cfdi_use: resolveMxCfdiUseStored(personal.cfdiUseCode),
-          account_status: "active",
         });
+        const { error: activatePersonalError } = await supabase.rpc(
+          "activate_own_profile",
+        );
+        if (activatePersonalError) throw activatePersonalError;
         await upsertAddress(supabase, {
           user_id: user.id,
           full_name: `${personalView.firstName} ${personalView.lastName}`.trim(),
@@ -312,8 +315,11 @@ export function CompleteProfileForm() {
           corporate_phone: businessView.corporatePhone.trim(),
           corporate_ext: businessView.corporateExt.trim() || null,
           phone: businessView.corporatePhone.trim(),
-          account_status: "active",
         });
+        const { error: activateBusinessError } = await supabase.rpc(
+          "activate_own_profile",
+        );
+        if (activateBusinessError) throw activateBusinessError;
       }
       await refreshProfile();
       try {
