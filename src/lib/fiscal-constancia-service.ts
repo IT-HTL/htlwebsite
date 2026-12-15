@@ -51,8 +51,12 @@ function toMeta(row: DbRow): FiscalConstanciaMeta {
   };
 }
 
+function serviceOrNull(): SupabaseClient | null {
+  return createServiceClient();
+}
+
 function serviceOrThrow(): SupabaseClient {
-  const admin = createServiceClient();
+  const admin = serviceOrNull();
   if (!admin) throw new Error("service_client_unavailable");
   return admin;
 }
@@ -61,35 +65,57 @@ export async function getActiveFiscalConstancia(
   userClient: SupabaseClient,
   userId: string,
 ): Promise<FiscalConstanciaMeta | null> {
-  const { data, error } = await userClient
-    .from("user_fiscal_documents")
-    .select(
-      "id, user_id, storage_pathname, original_filename, content_type, byte_size, sha256_hex, status, uploaded_at",
-    )
-    .eq("user_id", userId)
-    .eq("status", "active")
-    .maybeSingle();
+  try {
+    const { data, error } = await userClient
+      .from("user_fiscal_documents")
+      .select(
+        "id, user_id, storage_pathname, original_filename, content_type, byte_size, sha256_hex, status, uploaded_at",
+      )
+      .eq("user_id", userId)
+      .eq("status", "active")
+      .maybeSingle();
 
-  if (error || !data) return null;
-  return toMeta(data as DbRow);
+    if (error) {
+      console.error("[fiscal-constancia] meta select failed", error);
+      return null;
+    }
+    if (!data) return null;
+    return toMeta(data as DbRow);
+  } catch (err) {
+    console.error("[fiscal-constancia] meta select threw", err);
+    return null;
+  }
 }
 
 /** Staff / service: lee metadatos activos de cualquier usuario. */
 export async function getActiveFiscalConstanciaAdmin(
   userId: string,
 ): Promise<FiscalConstanciaMeta | null> {
-  const admin = serviceOrThrow();
-  const { data, error } = await admin
-    .from("user_fiscal_documents")
-    .select(
-      "id, user_id, storage_pathname, original_filename, content_type, byte_size, sha256_hex, status, uploaded_at",
-    )
-    .eq("user_id", userId)
-    .eq("status", "active")
-    .maybeSingle();
+  const admin = serviceOrNull();
+  if (!admin) {
+    console.error("[fiscal-constancia] admin meta: service_client_unavailable");
+    return null;
+  }
+  try {
+    const { data, error } = await admin
+      .from("user_fiscal_documents")
+      .select(
+        "id, user_id, storage_pathname, original_filename, content_type, byte_size, sha256_hex, status, uploaded_at",
+      )
+      .eq("user_id", userId)
+      .eq("status", "active")
+      .maybeSingle();
 
-  if (error || !data) return null;
-  return toMeta(data as DbRow);
+    if (error) {
+      console.error("[fiscal-constancia] admin meta select failed", error);
+      return null;
+    }
+    if (!data) return null;
+    return toMeta(data as DbRow);
+  } catch (err) {
+    console.error("[fiscal-constancia] admin meta select threw", err);
+    return null;
+  }
 }
 
 export async function uploadFiscalConstancia(opts: {
@@ -116,7 +142,12 @@ export async function uploadFiscalConstancia(opts: {
     return { ok: false, error: "encryption_unavailable", status: 503 };
   }
 
-  const admin = serviceOrThrow();
+  let admin: SupabaseClient;
+  try {
+    admin = serviceOrThrow();
+  } catch {
+    return { ok: false, error: "service_unavailable", status: 503 };
+  }
   const docId = randomUUID();
   const pathname = fiscalBlobPathname(opts.userId, docId);
 
@@ -182,7 +213,12 @@ export async function uploadFiscalConstancia(opts: {
 export async function deleteActiveFiscalConstancia(
   userId: string,
 ): Promise<{ ok: true } | { ok: false; error: string; status: number }> {
-  const admin = serviceOrThrow();
+  let admin: SupabaseClient;
+  try {
+    admin = serviceOrThrow();
+  } catch {
+    return { ok: false, error: "service_unavailable", status: 503 };
+  }
   const { data: row } = await admin
     .from("user_fiscal_documents")
     .select("id, storage_pathname")
@@ -217,7 +253,12 @@ export async function downloadFiscalConstanciaPdf(
   | { ok: true; buffer: Buffer; filename: string }
   | { ok: false; error: string; status: number }
 > {
-  const admin = serviceOrThrow();
+  let admin: SupabaseClient;
+  try {
+    admin = serviceOrThrow();
+  } catch {
+    return { ok: false, error: "service_unavailable", status: 503 };
+  }
   const { data: row, error } = await admin
     .from("user_fiscal_documents")
     .select(

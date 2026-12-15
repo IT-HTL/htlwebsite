@@ -78,122 +78,150 @@ function audit(
 }
 
 export async function GET(request: Request) {
-  const auth = await requireConfirmedUser(request);
-  if ("error" in auth) return auth.error;
+  try {
+    const auth = await requireConfirmedUser(request);
+    if ("error" in auth) return auth.error;
 
-  const limited = rateLimit(
-    `fiscal-meta:${auth.user.id}:${auth.ip}`,
-    META_LIMIT,
-    META_WINDOW_MS,
-  );
-  if (!limited.ok) return tooManyRequests(limited.retryAfterSec);
+    const limited = rateLimit(
+      `fiscal-meta:${auth.user.id}:${auth.ip}`,
+      META_LIMIT,
+      META_WINDOW_MS,
+    );
+    if (!limited.ok) return tooManyRequests(limited.retryAfterSec);
 
-  const meta = await getActiveFiscalConstancia(auth.supabase, auth.user.id);
-  return NextResponse.json({
-    ok: true,
-    document: meta,
-  });
+    const meta = await getActiveFiscalConstancia(auth.supabase, auth.user.id);
+    return NextResponse.json({
+      ok: true,
+      document: meta,
+    });
+  } catch (err) {
+    console.error("[api/account/fiscal-constancia] GET", err);
+    return NextResponse.json(
+      { ok: false, error: "lookup_failed" },
+      { status: 500 },
+    );
+  }
 }
 
 export async function POST(request: Request) {
-  const auth = await requireConfirmedUser(request);
-  if ("error" in auth) return auth.error;
-
-  const limited = rateLimit(
-    `fiscal-upload:${auth.user.id}:${auth.ip}`,
-    UPLOAD_LIMIT,
-    UPLOAD_WINDOW_MS,
-  );
-  if (!limited.ok) return tooManyRequests(limited.retryAfterSec);
-
-  const contentType = request.headers.get("content-type") || "";
-  if (!contentType.toLowerCase().includes("multipart/form-data")) {
-    return NextResponse.json(
-      { ok: false, error: "expected_multipart" },
-      { status: 400 },
-    );
-  }
-
-  let form: FormData;
   try {
-    form = await request.formData();
-  } catch {
+    const auth = await requireConfirmedUser(request);
+    if ("error" in auth) return auth.error;
+
+    const limited = rateLimit(
+      `fiscal-upload:${auth.user.id}:${auth.ip}`,
+      UPLOAD_LIMIT,
+      UPLOAD_WINDOW_MS,
+    );
+    if (!limited.ok) return tooManyRequests(limited.retryAfterSec);
+
+    const contentType = request.headers.get("content-type") || "";
+    if (!contentType.toLowerCase().includes("multipart/form-data")) {
+      return NextResponse.json(
+        { ok: false, error: "expected_multipart" },
+        { status: 400 },
+      );
+    }
+
+    let form: FormData;
+    try {
+      form = await request.formData();
+    } catch {
+      return NextResponse.json(
+        { ok: false, error: "invalid_form" },
+        { status: 400 },
+      );
+    }
+
+    const file = form.get("file");
+    if (!(file instanceof File)) {
+      return NextResponse.json(
+        { ok: false, error: "file_required" },
+        { status: 400 },
+      );
+    }
+
+    if (file.size <= 0 || file.size > FISCAL_CONSTANCIA_MAX_BYTES) {
+      return NextResponse.json(
+        {
+          ok: false,
+          error:
+            file.size > FISCAL_CONSTANCIA_MAX_BYTES ? "too_large" : "empty",
+        },
+        { status: 400 },
+      );
+    }
+
+    const buffer = Buffer.from(await file.arrayBuffer());
+    const result = await uploadFiscalConstancia({
+      userId: auth.user.id,
+      buffer,
+      mimeType: file.type || "application/pdf",
+      originalName: file.name || "constancia.pdf",
+    });
+
+    if (!result.ok) {
+      return NextResponse.json(
+        { ok: false, error: result.error },
+        { status: result.status },
+      );
+    }
+
+    audit(
+      auth.supabase,
+      "fiscal_constancia_uploaded",
+      {
+        doc_id: result.meta.id,
+        bytes: result.meta.byteSize,
+      },
+      auth.ip,
+      request,
+    );
+
+    return NextResponse.json({ ok: true, document: result.meta });
+  } catch (err) {
+    console.error("[api/account/fiscal-constancia] POST", err);
     return NextResponse.json(
-      { ok: false, error: "invalid_form" },
-      { status: 400 },
+      { ok: false, error: "upload_failed" },
+      { status: 500 },
     );
   }
-
-  const file = form.get("file");
-  if (!(file instanceof File)) {
-    return NextResponse.json(
-      { ok: false, error: "file_required" },
-      { status: 400 },
-    );
-  }
-
-  if (file.size <= 0 || file.size > FISCAL_CONSTANCIA_MAX_BYTES) {
-    return NextResponse.json(
-      { ok: false, error: file.size > FISCAL_CONSTANCIA_MAX_BYTES ? "too_large" : "empty" },
-      { status: 400 },
-    );
-  }
-
-  const buffer = Buffer.from(await file.arrayBuffer());
-  const result = await uploadFiscalConstancia({
-    userId: auth.user.id,
-    buffer,
-    mimeType: file.type || "application/pdf",
-    originalName: file.name || "constancia.pdf",
-  });
-
-  if (!result.ok) {
-    return NextResponse.json(
-      { ok: false, error: result.error },
-      { status: result.status },
-    );
-  }
-
-  audit(
-    auth.supabase,
-    "fiscal_constancia_uploaded",
-    {
-      doc_id: result.meta.id,
-      bytes: result.meta.byteSize,
-    },
-    auth.ip,
-    request,
-  );
-
-  return NextResponse.json({ ok: true, document: result.meta });
 }
 
 export async function DELETE(request: Request) {
-  const auth = await requireConfirmedUser(request);
-  if ("error" in auth) return auth.error;
+  try {
+    const auth = await requireConfirmedUser(request);
+    if ("error" in auth) return auth.error;
 
-  const limited = rateLimit(
-    `fiscal-delete:${auth.user.id}:${auth.ip}`,
-    UPLOAD_LIMIT,
-    UPLOAD_WINDOW_MS,
-  );
-  if (!limited.ok) return tooManyRequests(limited.retryAfterSec);
+    const limited = rateLimit(
+      `fiscal-delete:${auth.user.id}:${auth.ip}`,
+      UPLOAD_LIMIT,
+      UPLOAD_WINDOW_MS,
+    );
+    if (!limited.ok) return tooManyRequests(limited.retryAfterSec);
 
-  const result = await deleteActiveFiscalConstancia(auth.user.id);
-  if (!result.ok) {
+    const result = await deleteActiveFiscalConstancia(auth.user.id);
+    if (!result.ok) {
+      return NextResponse.json(
+        { ok: false, error: result.error },
+        { status: result.status },
+      );
+    }
+
+    audit(
+      auth.supabase,
+      "fiscal_constancia_deleted",
+      {},
+      auth.ip,
+      request,
+    );
+
+    return NextResponse.json({ ok: true });
+  } catch (err) {
+    console.error("[api/account/fiscal-constancia] DELETE", err);
     return NextResponse.json(
-      { ok: false, error: result.error },
-      { status: result.status },
+      { ok: false, error: "delete_failed" },
+      { status: 500 },
     );
   }
-
-  audit(
-    auth.supabase,
-    "fiscal_constancia_deleted",
-    {},
-    auth.ip,
-    request,
-  );
-
-  return NextResponse.json({ ok: true });
 }
