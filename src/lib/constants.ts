@@ -45,6 +45,9 @@ export function whatsappChatHref(locale: "es" | "en"): string {
 export const CONTACT_EMAIL = "jcruz@htlelec.com";
 /** Destinatarios de toda solicitud de contacto del sitio (formulario y popup). */
 export const CONTACT_LEAD_EMAILS = [
+  "hleach@htlelec.com",
+  "xquintero@htlelec.com",
+  "jcruz@htlelec.com",
   "fsanchez@htlelec.com",
 ] as const;
 export const CONTACT_PHONE_E164 = "523314793446";
