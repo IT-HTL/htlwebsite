@@ -344,6 +344,18 @@ export function AuthProvider({ children }: { children: ReactNode }) {
 
       if (event === "SIGNED_IN" && next?.user) {
         writeLastActivity(next.user.id, Date.now());
+        // Bootstrap staff HTL: promover si aplica y renovar JWT.
+        void fetch("/api/account/ensure-bootstrap-staff", { method: "POST" })
+          .then(async (res) => {
+            if (!res.ok || !mounted) return;
+            const body = (await res.json().catch(() => null)) as {
+              promoted?: boolean;
+            } | null;
+            if (!body?.promoted) return;
+            const { data } = await supabase.auth.refreshSession();
+            if (mounted && data.user) setUser(data.user);
+          })
+          .catch(() => undefined);
       }
       if (event === "SIGNED_OUT") {
         clearLastActivity();
@@ -351,7 +363,8 @@ export function AuthProvider({ children }: { children: ReactNode }) {
       }
 
       if (event === "TOKEN_REFRESHED") {
-        // JWT renovado; perfil / wishlist / notificaciones no cambian.
+        // JWT renovado; actualizar user por si cambió app_metadata (staff).
+        if (next?.user) setUser(next.user);
         return;
       }
 

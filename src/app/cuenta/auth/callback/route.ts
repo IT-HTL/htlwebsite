@@ -89,11 +89,25 @@ export async function GET(request: Request) {
     next?.startsWith("/cuenta/reestablecer"),
   );
 
-  const {
+  let {
     data: { user },
   } = await supabase.auth.getUser();
 
   if (user && !isPasswordRecovery) {
+    // Correos HTL bootstrap → admin en app_metadata (si aplica) y refrescar JWT.
+    try {
+      const { ensureBootstrapStaffRole } = await import(
+        "@/lib/staff-bootstrap"
+      );
+      const boot = await ensureBootstrapStaffRole(user);
+      if (boot.promoted) {
+        const { data: refreshed } = await supabase.auth.refreshSession();
+        if (refreshed.user) user = refreshed.user;
+      }
+    } catch {
+      /* no bloquear el callback */
+    }
+
     const { data: profile } = await supabase
       .from("profiles")
       .select("*")
